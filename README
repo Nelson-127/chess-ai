@@ -1,0 +1,31 @@
+Chess Project README
+Overview
+This is a chess project written in Python, utilizing the chess library. The project aims to create a comprehensive chess game with AI capabilities.
+
+Directory Structure
+The project is organized into the following directories:
+
+AI: Contains the AI-related code, including the AI.py file.
+ChessAI: Holds the ChessAI.py file, which defines the ChessAI class.
+ChessLogic: Contains the ChessLogic.py file, which handles the game logic.
+ChessUI: Holds the ChessUI.py file, which defines the user interface.
+endgame: Contains the endgames.py file, which deals with endgame scenarios.
+heuristics: Holds the heuristicsv1.py and pesto_heuristics.py files, which define the heuristics for the AI.
+tests: Contains the run_test.py file, which runs tests for the project.
+Installation
+To install the project, follow these steps:
+
+Clone the repository: git clone https://github.com/CyberSpecter019/chess-project.git
+Install the required libraries: pip install -r requirements.txt
+Run the project: python play.py
+Usage
+To play the game, run the play.py file. This will launch the user interface, and you can start playing against the AI.
+
+Contributing
+Contributions are welcome! If you'd like to contribute to the project, please fork the repository and submit a pull request.
+
+License
+This project is licensed under the MIT License.
+
+Acknowledgments
+This project uses the chess library, which is licensed under the MIT License.

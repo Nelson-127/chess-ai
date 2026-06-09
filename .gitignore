@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.idea/
+.vscode/
+
+.DS_Store
+
+endgame/syzgy-3-4-5/
